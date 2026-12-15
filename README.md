@@ -27,4 +27,6 @@ I'm **Jogesh Kumar Ghadai**, a technical lead in Bengaluru with **8+ years** in 
 
 **Which agents can work in parallel?** In my [Google ADK example](https://github.com/Jogesh6895/agentic-design-pattern-projects/blob/c6baf9d3880a8910b5587997c0beb9e288125f31/3_2_parallelization_google_adk.py#L62-L129), three researchers work independently. A final agent combines their findings once all three finish.
 
-**Certifications** · Claude Certified Architect – Professional · Google Cloud Generative AI Leader
+**Certifications** : 
+- Claude Certified Architect – Professional
+- Google Cloud Generative AI Leader
