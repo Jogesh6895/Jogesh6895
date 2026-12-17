@@ -3,15 +3,18 @@
   <img src="assets/workshop.svg" width="100%" alt="Jogesh Kumar Ghadai, Technical Lead in Bengaluru, India. Python backends and agentic AI.">
 </picture>
 
-I build **Python services** for AI agents and data pipelines. Over **8+ years** in software engineering, I’ve led teams of **3–4 engineers** and built systems that run on Kubernetes.
+I’m a **Technical Lead at InfoVision** with **8+ years** in software engineering. I build Python APIs, AI agents and data pipelines. I’ve led teams of **3–4 engineers** and mentored developers through code reviews and design discussions.
 
 [LinkedIn](https://www.linkedin.com/in/jogesh-kumar-ghadai/) &nbsp; · &nbsp; [All repositories](https://github.com/Jogesh6895?tab=repositories)
 
 ## <img src="assets/section0.svg" alt="" width="22" height="22"> &nbsp;What I’ve shipped
 
-- I co-developed an n8n OpenRouter node and built an agent to migrate **about 340 workflows**.
-- I cut cloud costs by **80%** for the Kubernetes workloads I scaled with KEDA. I tracked queue depth and pod health in Grafana.
-- I led a live migration from Redis to Apache Doris with **zero downtime**.
+- **Workflow automation** · I co-developed an OpenRouter node for n8n and built an agent that migrated **about 340 workflows** to it.
+- **Customer support** · I built FastMCP tools for a RAG system so support agents could query database tables, policy documents and FAQs in natural language.
+- **Incident research** · I deployed a multi-agent system with Google ADK and LangChain that grounded answers in Confluence incident reports and external search results.
+- **AI usage reporting** · I helped consolidate Apache Airflow tasks to track how teams across the organization used AI tools.
+- **Cloud costs** · I cut costs by **80%** for the Kubernetes workloads I scaled with KEDA. I tracked queue depth and pod health in Grafana.
+- **Data migration** · I led a live migration from Redis to Apache Doris with **zero downtime**.
 
 ## <img src="assets/section1.svg" alt="" width="22" height="22"> &nbsp;Inside my projects
 
@@ -49,4 +52,8 @@ I build **Python services** for AI agents and data pipelines. Over **8+ years** 
 - **Cached retrieval** · [Checking Redis first](https://github.com/Jogesh6895/chromadb-rag-system-python/blob/7ff076bb2b8e05b77c7a9a72d003de96dd0c525c/src/query/engine.py#L78-L97) lets a repeated query skip the ChromaDB search.
 - **API deployment** · Follow a [FastAPI endpoint](https://github.com/Jogesh6895/host-api-kubernetes/blob/f2690a1f9a7022d646fed39aeda38b889d9bde08/main.py#L18-L30) into its [Kubernetes deployment](https://github.com/Jogesh6895/host-api-kubernetes/blob/f2690a1f9a7022d646fed39aeda38b889d9bde08/kubectl_deployment/deployment.yaml).
 
-**Certifications** &nbsp; · &nbsp; Claude Certified Architect – Professional &nbsp; · &nbsp; Google Cloud Generative AI Leader
+## Certifications and recognition
+
+- [Claude Certified Architect – Professional](https://www.credly.com/badges/d9a1140b-f0d6-4b98-917a-8c15a8663ea1/public_url) · Anthropic · December 2026
+- [Generative AI Leader](https://www.credly.com/badges/d3137388-cb41-4b17-8c02-1143806581e3/public_url) · Google Cloud · March 2026
+- **Budding Star** · InfoVision · November 2026
