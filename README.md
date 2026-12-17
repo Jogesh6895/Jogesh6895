@@ -56,4 +56,6 @@ I’m a **Technical Lead at InfoVision** with **8+ years** in software engineeri
 
 - [Claude Certified Architect – Professional](https://www.credly.com/badges/d9a1140b-f0d6-4b98-917a-8c15a8663ea1/public_url) · Anthropic · December 2026
 - [Generative AI Leader](https://www.credly.com/badges/d3137388-cb41-4b17-8c02-1143806581e3/public_url) · Google Cloud · March 2026
+- [MTA: Introduction to Programming Using Python](https://www.credly.com/badges/ec3db476-0f24-464b-a3dd-009514c90caa) · Microsoft · February 2019
 - **Budding Star** · InfoVision · November 2026
+- **Best Troubleshooter** · Mindfire Digital LLP · Awarded twice (December 2023 and January 2025) for resolving critical production incidents.
