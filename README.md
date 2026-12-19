@@ -5,7 +5,7 @@
 
 I’m a **Technical Lead at InfoVision** with **8+ years** in software engineering. I build Python APIs, AI agents and data pipelines. I’ve led teams of **3–4 engineers** and mentored developers through code reviews and design discussions.
 
-[LinkedIn](https://www.linkedin.com/in/jogesh-kumar-ghadai/) &nbsp; · &nbsp; [All repositories](https://github.com/Jogesh6895?tab=repositories)
+[Portfolio](https://jogeshghadai.pages.dev/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jogesh-kumar-ghadai/) &nbsp; · &nbsp; [All repositories](https://github.com/Jogesh6895?tab=repositories)
 
 ## <img src="assets/section0.svg" alt="" width="22" height="22"> &nbsp;What I’ve shipped
 
